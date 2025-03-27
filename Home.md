@@ -1,1 +1,1 @@
-Welcome to the wh05-1st-teamS-JungSung wiki!
+Welcome to the 멋진 위키 ✨!
