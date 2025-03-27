@@ -10,6 +10,6 @@
             관련 자료
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">Sample</a></li>
+            <li><a href="https://github.com/RJ-Stony/wh05-1st-teamS-JungSung">Sample</a></li>
         </ul>
     </details>
